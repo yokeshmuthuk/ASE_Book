@@ -1,0 +1,66 @@
+# =========================
+# Unity Generated Folders
+# =========================
+[Ll]ibrary/
+[Tt]emp/
+[Oo]bj/
+[Bb]uild/
+[Bb]uilds/
+[Ll]ogs/
+UserSettings/
+
+# =========================
+# IDE / Editor Files
+# =========================
+*.csproj
+*.unityproj
+*.sln
+*.suo
+*.tmp
+*.user
+*.userprefs
+*.pidb
+*.booproj
+*.svd
+*.pdb
+*.mdb
+*.opendb
+*.VC.db
+
+# Visual Studio Code
+.vscode/
+
+# Rider
+.idea/
+
+# =========================
+# OS Generated Files
+# =========================
+.DS_Store
+Thumbs.db
+
+# =========================
+# Unity Cache / Misc
+# =========================
+MemoryCaptures/
+Recordings/
+
+# =========================
+# Addressables / Asset Bundles
+# =========================
+ServerData/
+
+# =========================
+# Custom Ignore (Your File)
+# =========================
+.claude
+.claude/
+
+# =========================
+# Optional: Large Files (if not using Git LFS)
+# =========================
+*.zip
+*.rar
+*.7z
+*.mp4
+*.mov
